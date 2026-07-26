@@ -24,6 +24,17 @@
     {% render 'meta-tags' %}
 
     {{ content_for_header }}
+{{ 'variables.css' | asset_url | stylesheet_tag }}
+{{ 'base.css' | asset_url | stylesheet_tag }}
+{{ 'layout.css' | asset_url | stylesheet_tag }}
+{{ 'components.css' | asset_url | stylesheet_tag }}
+{{ 'utilities.css' | asset_url | stylesheet_tag }}
+{{ 'animations.css' | asset_url | stylesheet_tag }}
+{{ 'sections.css' | asset_url | stylesheet_tag }}
+{{ 'responsive.css' | asset_url | stylesheet_tag }}
+{{ 'fonts.css' | asset_url | stylesheet_tag }}
+{{ 'script.js' | asset_url | script_tag }}
+
   </head>
 
   <body>
